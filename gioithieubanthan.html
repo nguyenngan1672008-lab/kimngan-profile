@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu bản thân - Kim Ngân</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffe6f0;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header-box {
+            background: white;
+            width: 320px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .avatar {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ffb6d5;
+            margin-bottom: 15px;
+        }
+
+        .header-box h1 {
+            font-size: 22px;
+            color: #ff5fa2;
+            margin: 8px 0;
+        }
+
+        .header-box p {
+            font-size: 14px;
+            color: #ff8fbf;
+            font-style: italic;
+            margin: 0;
+        }
+
+        /* Nội dung */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            width: 560px;
+            max-width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .box h2 {
+            text-align: center;
+            color: #ff69b4;
+        }
+
+        .box p {
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        /* Sản phẩm */
+        .products {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            width: 260px;
+            background: #fff3f8;
+            padding: 18px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 2px dashed #ffb6d5;
+        }
+
+        /* Footer */
+        footer {
+            background: #ffb6d5;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Hoa rơi nhẹ */
+        .flower {
+            position: fixed;
+            top: -30px;
+            font-size: 18px;
+            animation: fall linear infinite;
+            opacity: 0.8;
+            z-index: 999;
+        }
+
+        @keyframes fall { 
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+        .intro-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    margin: 0 30px 40px;
+}
+
+.product-box {
+    background: white;
+    padding: 35px;
+    border-radius: 30px;
+    width: 95%;
+    max-width: 1000px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.product-list {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.crab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 48px;
+    animation: crabMove 2s infinite alternate ease-in-out;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+@keyframes crabMove {
+    from {
+        transform: translateX(0) rotate(0deg);
+    }
+    to {
+        transform: translateX(-15px) rotate(10deg);
+    }
+}
+.cow {
+    position: fixed;
+    bottom: 90px;          /* nằm trên chú cua một chút */
+    left: 20px;            /* góc trái màn hình */
+    width: 80px;           /* kích thước bò */
+    animation: cowWalk 6s infinite linear;
+    z-index: 1000;
+}
+
+@keyframes cowWalk {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(120px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header-box">
+        <img src="anh.jpg" class="avatar">
+        <h1>Xin chào mình là Kim Ngân!</h1>
+        <p>We yourself, don't be anymore else</p>
+    </div>
+
+    <!-- Nội dung -->
+
+       <!-- Giới thiệu bản thân -->
+<div class="intro-container">
+    <div class="box">
+        <h2>🌸 Giới thiệu bản thân🌸 </h2>
+        <p>
+            🌷 Mình tên là Nguyễn Thị Kim Ngân <br>
+            🌷 Học lớp 12A2 <br>
+            🌷 Trường THCS-THPT Minh Hoà <br>
+            🌷 Sở thích của mình là: nghe nhạc, xem phim, chụp ảnh.
+        </p>
+    </div>
+</div>
+
+<!-- Sản phẩm học tập -->
+<div class="product-container">
+    <div class="product-box">
+        <h2 style="text-align:center; color:#ff69b4;">
+            📚 Hoạt động & sản phẩm học tập 📚
+        </h2>
+
+        <div class="product-list">
+            <div class="product">
+                <p>Sản phẩm 1</p>
+                <img src="hoatdong1.jpg">
+            </div>
+
+            <div class="product">
+                <p>Sản phẩm 2</p>
+                <img src="hoatdong2.jpg">
+            </div>
+
+            <div class="product">
+                <p>Sản phẩm 3</p>
+                <img src="hoatdong3.jpg">
+            </div>
+        </div>
+    </div>
+</div> 
+<!-- Video & Audio -->
+<div class="product-container">
+    <div class="product-box">
+        <h2 style="text-align:center; color:#ff69b4;">
+            🎬 Video & Âm thanh giới thiệu 🎧
+        </h2>
+
+        <div style="
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        ">
+
+            <!-- Video -->
+            <div style="width: 55%; text-align:center;">
+                <video width="100%" controls style="border-radius:20px;">
+                    <source src="video.mp4" type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ video.
+                </video>
+            </div>
+
+            <!-- Audio -->
+            <div style="width: 35%; text-align:center;">
+                <p style="color:#ff69b4; font-weight:bold;">
+                    🎵 Audio giới thiệu 🎵
+                </p>
+                <audio controls style="width:100%;">
+                    <source src="audio.mp3" type="audio/mpeg">
+                    Trình duyệt của bạn không hỗ trợ audio.
+                </audio>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer>
+        📧 Gmail: nguyenngan1672008@gmail.com <br>
+        🌐 Facebook:
+        <a href="https://www.facebook.com/share/1Dv67vEu8n/" target="_blank">
+            Facebook của Kim Ngân
+        </a>
+    </footer>
+
+    <!-- Hoa rơi -->
+    <script>
+        function createFlower() {
+            const flower = document.createElement("div");
+            flower.classList.add("flower");
+            flower.innerHTML = "🌸";
+            flower.style.left = Math.random() * window.innerWidth + "px";
+            flower.style.animationDuration = Math.random() * 4 + 6 + "s";
+            document.body.appendChild(flower);
+
+            setTimeout(() => {
+                flower.remove();
+            }, 9000);
+        }
+
+        setInterval(createFlower, 900);
+    </script>
+<!-- Sticker chú cua -->
+<div class="crab">🦀</div>
+<!-- Sticker chú bò -->
+<img src="cow.png" class="cow">
+</body>
+</html>
